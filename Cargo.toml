@@ -1,0 +1,16 @@
+[package]
+name = "ailloli_rag"
+version = "0.0.1"
+edition = "2021"
+rust-version = "1.88"
+description = "Retrieval-augmented generation infrastructure for the Ailloli ecosystem."
+license = "Apache-2.0 OR MIT"
+readme = "README.md"
+repository = "https://github.com/AilloliAI/ailloli_rag"
+documentation = "https://docs.rs/ailloli_rag"
+publish = ["crates-io"]
+keywords = ["ailloli", "rag", "retrieval", "ai"]
+categories = ["science"]
+
+[lib]
+path = "src/lib.rs"
